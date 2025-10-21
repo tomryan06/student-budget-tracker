@@ -1,0 +1,17 @@
+{
+  "Expense": [
+    "Books",
+    "Entertainment",
+    "Food",
+    "Other",
+    "Rent",
+    "Transport"
+  ],
+  "Income": [
+    "Gift",
+    "Loan",
+    "Other",
+    "Salary",
+    "Scholarship"
+  ]
+}
